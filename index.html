@@ -1,0 +1,62 @@
+
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="ie=edge">
+  <title>Document</title>
+</head>
+<body>
+    
+  <script>
+    
+    
+
+let students = ["Ali", "Ahmed", "aylan", "Usman", "zain"];
+document.write(students + "<br>");
+
+
+document.write("find index alyan:", students[2]);
+
+
+students.push("Hassan");
+document.write("After adding at end:", students+ "<br>");
+
+// 
+students.pop();
+document.write("last student delete:", students+ "<br>");
+
+// 5. Add a new student at the beginning
+students.unshift("Bilal");
+document.write("fast me student add:", students+ "<br>");
+
+// 6. Remove the first student
+students.shift();
+document.write(" fast me removed student:", students+ "<br>");
+
+//total student 
+document.write("Total students:", students.length+ "<br>");
+
+// ahmed ki index 
+document.write(students.indexOf("Ahmed"));
+
+
+document.write("alyan class me hai true", students.includes("alyan")+ "<br>");
+
+// 10. Copy first 2 students using slice
+let firstTwoStudents = students.slice(0, 2);
+document.write(firstTwoStudents+ "<br>");
+
+
+students.splice(1, 1,"shahbaz");
+document.write( students+ "<br>");
+
+
+    
+    
+    
+    
+    
+  </script>
+</body>
+</html>
